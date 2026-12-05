@@ -20,13 +20,39 @@ Oceanography · Scientific Computing · Research Software
 - **流れと生き物の関係を探る** — 海の流れと生態系を組み合わせたモデルで、栄養塩や植物プランクトンの分布・変化を調べます。
 - **現場の海を知る** — 研究に応じて船上観測にも参加し、実際の海のデータを扱います。
 
-### 🎬 モデルで見る、変化する海
+## 🛰️ 宇宙から見る海
 
-[![NPZDモデルによる植物プランクトン分布の変化（8秒のループアニメーション）](assets/ecosystem.gif)](https://hiromichi-sato.github.io/assets/ecosystem-loop.mp4)
+衛星データを地図にすると、海面に広がる渦や帯状の模様が見えてきます。広い海を見渡し、場所や形がどう変わるかを追います。
 
-*植物プランクトン分布のシミュレーション（NPZDモデル）。画像は自動で繰り返し再生されます。クリックするとMP4動画を開けます。*
+| 渦状のパターン | 帯状のパターン |
+| --- | --- |
+| [![衛星データに見られる渦状の模様](assets/satellite-map.webp)](assets/satellite-map.webp) | [![衛星データに見られる帯状の模様](assets/satellite-analysis.webp)](assets/satellite-analysis.webp) |
 
-[▶ 衛星データで海の渦の動きを見る（MP4）](https://hiromichi-sato.github.io/assets/satellite-eddy.mp4) · [▶ 研究ページで解説と動画を見る](https://hiromichi-sato.github.io/research.html)
+## 🎬 動きで見る海の研究
+
+観測データとシミュレーション、それぞれの「時間変化」を並べました。**GIFは各動画の冒頭8秒のプレビューです。画像をクリックすると元のMP4を開けます。** 色の意味やスケールは動画ごとに異なります。
+
+| 衛星観測：海面の高さから渦を追う | 生態系モデル：植物プランクトンの分布 |
+| --- | --- |
+| [![絶対力学的海面高度（ADT）の時間変化](assets/satellite-eddy.gif)](https://hiromichi-sato.github.io/assets/satellite-eddy.mp4) | [![NPZDモデルによる植物プランクトン分布の変化](assets/ecosystem.gif)](https://hiromichi-sato.github.io/assets/ecosystem-loop.mp4) |
+| 海面の高さの変化から、渦の位置や形の移り変わりを見ます。 | 栄養塩・植物プランクトン・動物プランクトン・デトリタスを扱うNPZDモデルの例です。 |
+
+| 物理モデル：黒潮域の塩分 | 生態系モデル：伊豆周辺の植物プランクトン |
+| --- | --- |
+| [![黒潮域の塩分の時間変化](assets/kuroshio.gif)](https://hiromichi-sato.github.io/assets/model-kuroshio.mp4) | [![NEMUROモデルによる伊豆周辺の小型植物プランクトンの時間変化](assets/izu-plankton.gif)](https://hiromichi-sato.github.io/assets/izu-sphy.mp4) |
+| 海水の塩分分布が時間とともにどう変化するかを再現します。 | NEMUROモデルによる、小型植物プランクトンの分布変化の例です。 |
+
+[▶ 硝酸塩のシミュレーション](https://hiromichi-sato.github.io/assets/model-nitrate.mp4) · [▶ 大型植物プランクトンとの比較](https://hiromichi-sato.github.io/assets/izu-lphy.mp4) · [解説とすべての動画](https://hiromichi-sato.github.io/research.html)
+
+## 🚢 船から見る海
+
+画面の中のデータだけでなく、研究に応じて船上観測にも参加しています。海で得た観測と、衛星・モデルで捉える変化を結びつけて考えます。
+
+| 船から海中へ | 船上から見る沿岸の風景 |
+| --- | --- |
+| [![船の脇で海中に下ろされた観測機器](assets/ship-observation.webp)](assets/ship-observation.webp) | [![観測船から見た島の海岸線](assets/ship-coast.webp)](assets/ship-coast.webp) |
+
+[📷 船上観測のフォトギャラリー](https://hiromichi-sato.github.io/research.html#ship)
 
 ## 🛠️ 開発しているもの
 
