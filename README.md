@@ -8,7 +8,7 @@ Oceanography · Scientific Computing · Research Software
 
 研究と並行して、データを探索したり、結果を図にまとめたりするための科学ソフトウェアも開発しています。
 
-[🌐 Website / ウェブサイト](https://hiromichi-sato.github.io/) · [研究紹介](https://hiromichi-sato.github.io/research.html) · [経歴](https://hiromichi-sato.github.io/profile.html) · [研究業績](https://hiromichi-sato.github.io/achievements.html)
+[🌐 Website / ウェブサイト](https://hiromichi-sato.github.io/) 
 
 ## 🌊 どんな研究をしている？
 
