@@ -66,7 +66,7 @@ Oceanography · Scientific Computing · Research Software
 - **現在：** [東京大学大学院 農学生命科学研究科 水圏生物科学専攻](https://www.a.u-tokyo.ac.jp/) 博士課程。[大気海洋研究所の環境動態グループ](https://lmr.aori.u-tokyo.ac.jp/feog/)に所属。
 - **修士研究：**[北海道大学環境科学院](https://www.ees.hokudai.ac.jp/)
 - **学部研究：**[北海道大学水産学部](https://www2.fish.hokudai.ac.jp/)
-- ***教育：** [マリンチャレンジプログラム](https://marinechallenge.lne.st/)、[新雪](https://shinsetsu.hokkaido.jp/)
+- **教育：** [マリンチャレンジプログラム](https://marinechallenge.lne.st/)、[新雪](https://shinsetsu.hokkaido.jp/)
 
 海洋研究、科学ソフトウェア、データ可視化、科学教育に関心があります。研究や開発については、[ウェブサイトの連絡先](https://hiromichi-sato.github.io/contact.html)をご覧ください。
 
