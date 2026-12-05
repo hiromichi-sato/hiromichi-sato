@@ -1,55 +1,53 @@
 # Hi there, I'm Hiromichi Sato 👋
 
-**Oceanography | Scientific Computing | Ocean Modeling | Science Education**
+**Oceanography | Scientific Computing | Research Software Development**
 
-I am a Ph.D. student at the University of Tokyo, studying physical and biological oceanography. My interests lie at the intersection of ocean dynamics, marine ecosystems, and computational science.
+I am a Ph.D. student at the University of Tokyo, studying ocean dynamics and marine ecosystems through satellite observations, numerical modeling, and data science.
 
-I am also developing scientific software to make ocean modeling and simulation more accessible to researchers, engineers, and students.
+Beyond oceanographic research, I develop scientific software to make data analysis, numerical simulation, and scientific visualization more accessible to researchers and students.
 
 🌐 [Personal Website](https://hiromichi-sato.github.io/)
 
 ## 🔭 I'm currently working on
 
-- Life cycles of oceanic mesoscale eddies and their physical and biological impacts.
-- Interactions between ocean circulation and marine ecosystems.
-- Satellite remote sensing and large-scale ocean data analysis.
-- **SHIMANAMI** — an accessible ocean circulation and ecosystem modeling platform for browsers and mobile devices.
+- Dynamics and life cycles of oceanic mesoscale eddies
+- Interactions between ocean dynamics and marine ecosystems
+- Physical–biogeochemical coupled modeling
+- Satellite remote sensing and ocean data analysis
+- Scientific software and research workflow development
 
-## 🌱 I'm currently exploring
+## 📂 Research & Software Projects
+
+### 🌊 Ocean Science
+
+| Project | Description |
+|---|---|
+| [Mesoscale Eddy Life Cycles](https://github.com/hiromichi-sato/mesoscale-eddy-life-cycles) | Research on the growth and decay of oceanic mesoscale eddies. |
+| [Aqua Level Lab](https://github.com/hiromichi-sato/CoastalOceanDataProject) | A research workbench for accessing, integrating, analyzing, and visualizing oceanographic and water quality observations. |
+
+### 🛠️ Scientific Research Tools
+
+| Project | Description |
+|---|---|
+| [Scientific Data Explorer](https://github.com/hiromichi-sato/data_anal_NetCDF) | A VS Code extension for exploring and visualizing NetCDF, CSV, and Excel files. |
+| [Panel Figure Editor](https://github.com/hiromichi-sato/panel-figure-editor) | A browser-based tool for creating multi-panel figures for scientific publications, with customizable layouts, annotations, and high-resolution export. |
+
+## 🌱 Research & Technical Interests
 
 - Geophysical fluid dynamics
-- Physical–biogeochemical interactions
+- Numerical ocean modeling
+- Marine ecosystem modeling
+- Machine learning and data science
+- Scientific visualization
 - Ocean digital twins
-- High-performance scientific computing
-- WebAssembly and cross-platform scientific applications
-- Machine learning for ocean sciences
+- Accessible scientific computing
 
-## 🛠️ Technical Interests
+## 🤝 Collaboration
 
-- **Scientific Computing:** Python, Fortran, numerical simulation
-- **Ocean Modeling:** ROMS, MRI.COM, NPZD, NEMURO
-- **Data Science:** Machine learning, satellite remote sensing, spatiotemporal analysis
-- **Software Development:** WebAssembly, scientific visualization, GUI applications
+I am interested in interdisciplinary collaborations involving ocean science, computational technology, scientific software development, and science education.
 
-## 🤝 I'm looking to collaborate on
-
-- Ocean circulation and ecosystem modeling
-- Marine environmental monitoring and prediction
-- Open-source scientific software
-- Ocean digital twins and industrial applications
-- Science and technology education
-
-## 🎓 Education & Outreach
-
-I am passionate about creating opportunities for young researchers and making advanced scientific tools accessible beyond traditional academic environments.
-
-My goal is to bridge scientific research, technological innovation, education, and real-world applications.
-
-## 📫 Connect with me
-
-- Website: [hiromichi-sato.github.io](https://hiromichi-sato.github.io/)
-- GitHub: [@hiromichi-sato](https://github.com/hiromichi-sato)
+For more information about my research, publications, and activities, please visit my [personal website](https://hiromichi-sato.github.io/).
 
 ---
 
-*Making ocean science more accessible through research, technology, and education.*
+*Making science more accessible through research, technology, and education.*
