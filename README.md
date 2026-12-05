@@ -10,10 +10,6 @@ Oceanography · Scientific Computing · Research Software
 
 [🌐 Website / ウェブサイト](https://hiromichi-sato.github.io/) · [研究紹介](https://hiromichi-sato.github.io/research.html) · [経歴](https://hiromichi-sato.github.io/profile.html) · [研究業績](https://hiromichi-sato.github.io/achievements.html)
 
-![船上観測で撮影した海と島の風景](assets/ocean-fieldwork.webp)
-
-*船上観測の風景。衛星から見る海、船から測る海、モデルで再現する海をつなげて研究しています。*
-
 ## 🌊 どんな研究をしている？
 
 - **海の渦を追う** — 衛星データから渦の位置や形の変化を捉え、その成長・衰退を調べます。
@@ -67,9 +63,10 @@ Oceanography · Scientific Computing · Research Software
 
 ## 🌱 これまでと、これから
 
-- **現在：** 東京大学大学院 農学生命科学研究科 水圏生物科学専攻 博士課程。大気海洋研究所の環境動態グループに所属。
-- **修士研究：** 北海道大学で、津軽海峡の渦が低次生産に及ぼす影響を研究。
-- **ソフトウェア開発：** 魚群・動物プランクトンの空間分布を可視化するプロジェクトで、2023年度IPA未踏事業に採択。
+- **現在：** [東京大学大学院 農学生命科学研究科 水圏生物科学専攻](https://www.a.u-tokyo.ac.jp/) 博士課程。[大気海洋研究所の環境動態グループ](https://lmr.aori.u-tokyo.ac.jp/feog/)に所属。
+- **修士研究：**[北海道大学環境科学院](https://www.ees.hokudai.ac.jp/)
+- **学部研究：**[北海道大学水産学部](https://www2.fish.hokudai.ac.jp/)
+- ***教育：** [マリンチャレンジプログラム](https://marinechallenge.lne.st/)、[新雪](https://shinsetsu.hokkaido.jp/)
 
 海洋研究、科学ソフトウェア、データ可視化、科学教育に関心があります。研究や開発については、[ウェブサイトの連絡先](https://hiromichi-sato.github.io/contact.html)をご覧ください。
 
